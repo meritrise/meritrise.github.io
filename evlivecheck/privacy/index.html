@@ -11,32 +11,36 @@
 <main>
   <p><a href="../../">← Meritrise</a></p>
   <h1>EVLiveCheck privacy policy</h1>
-  <p>Last updated: 22 December 2026. Applies to the app EVLiveCheck (package <code>app.maxus9.dash</code>), from Google Play and from the GitHub releases of its source repository. Published by Meritrise.</p>
-
-  <h2>What stays on your device</h2>
+  <p>Meritrise last updated this policy on 23 December 2026. It covers EVLiveCheck (<code>app.maxus9.dash</code>) distributed through Google Play and GitHub.</p>
+  <h2>Vehicle data and Bluetooth</h2>
+  <p>EVLiveCheck reads vehicle data through a Bluetooth OBD-II adapter. Live readings, trouble codes, trips and field recordings stay on your device unless you choose to share a file. You choose the recipient or app in the Android share menu. EVLiveCheck does not upload vehicle data to Meritrise or send it to the advertising SDK.</p>
+  <p>On Android 11 and earlier, Android requires location permission to scan for Bluetooth adapters. EVLiveCheck uses that permission to find adapters. It does not read GPS coordinates. The advertising SDK can estimate your approximate location from your IP address.</p>
+  <h2>Advertising and app performance</h2>
+  <p>EVLiveCheck uses Google AdMob for banner ads. When active, the Google Mobile Ads SDK automatically collects and shares the following data with Google for advertising, analytics and fraud prevention.</p>
   <ul>
-    <li><strong>Everything read from the car</strong> stays on the device: live values, trouble codes, trips and field kit files. The app never sends them anywhere.</li>
-    <li>The app does not read your location. Android 11 and older call a Bluetooth search "location", so the app asks for that permission there only to find adapters.</li>
-    <li>The app does not ask for a name, email address or account.</li>
+    <li><strong>Approximate location.</strong> Google can use your IP address to estimate your general area.</li>
+    <li><strong>App interactions.</strong> These include app launches, taps and video views.</li>
+    <li><strong>Crash logs.</strong> These contain technical details about crashes in the app or the ads SDK.</li>
+    <li><strong>Diagnostics.</strong> These include app launch time, how often the app stops responding and energy use.</li>
+    <li><strong>Device or other IDs.</strong> These can include the Android advertising ID, app set ID and other identifiers available to the SDK.</li>
   </ul>
-
-  <h2>What goes over the internet</h2>
+  <p>The SDK encrypts this data in transit using TLS. Read <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google’s Mobile Ads SDK disclosure</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+  <p>Where consent is required, the app asks for your choice before requesting ads. You can revisit this choice under <strong>Settings → Privacy choices</strong> where available.</p>
+  <h2>Purchases</h2>
+  <p>Buying Remove ads is optional. Google Play processes the one-time payment. EVLiveCheck checks your purchase history for this item with Google Play at startup and acknowledges the purchase so it can restore or update your access. The app stores only whether ads have been removed. It does not receive your card or bank details. Once the purchase is recognised, the app skips loading ads on subsequent launches.</p>
+  <h2>Daily count and updates</h2>
   <ul>
-    <li><strong>Daily count.</strong> Once a day the app downloads one small file from the project's GitHub releases, so the number of downloads shows how many devices use it. No ID, version or car data is sent. You can switch it off in Settings.</li>
-    <li><strong>Updates (GitHub build only).</strong> The app asks GitHub for the newest release and downloads it when you press Update. The Google Play build is updated by Google Play.</li>
-    <li><strong>Ads.</strong> The app shows banner ads from Google AdMob. Google's Mobile Ads SDK may collect your device's advertising ID, IP address, device information and how you interact with the ads, to show and measure ads and to prevent fraud. Where the law requires it (for example in the EEA and the UK), the app first asks for your consent. You can change that choice later in <strong>Settings → Privacy choices</strong>. Google's policy: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
-    <li><strong>Remove ads.</strong> The purchase is made and paid in Google Play, under Google's terms. The app only keeps "ads removed: yes/no" on the device and asks Google Play at each start whether the purchase still exists. After it, the ads SDK no longer runs.</li>
+    <li><strong>Daily count.</strong> The app downloads a small file from GitHub over HTTPS once a day to count active devices. The request includes no vehicle data, app version or device ID. You can turn this off in the app settings.</li>
+    <li><strong>Updates.</strong> The GitHub edition checks GitHub for releases and downloads the update you select. Google Play manages updates for the Play edition.</li>
   </ul>
-  <p>GitHub and Google see your IP address, as with any web page.</p>
-
+  <p>GitHub receives your IP address when your device connects to it. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+  <h2>Retention and deletion</h2>
+  <p>EVLiveCheck does not require an account. Meritrise has no server copy of your vehicle records. Clearing app storage or uninstalling the app removes its private local data. Files you exported to Downloads or shared with another app remain there until you delete them separately.</p>
+  <p>Google and GitHub handle the information they receive under their own retention and deletion policies. Clearing app storage does not erase data already held by those services. See <a href="https://policies.google.com/technologies/retention">Google’s data retention policy</a> and the GitHub Privacy Statement linked above.</p>
   <h2>Children</h2>
-  <p>The app is not made for children.</p>
-
-  <h2>Changes</h2>
-  <p>If this policy changes, the new version is published on this page with a new date.</p>
-
-  <h2>Contact</h2>
-  <p>Email <a href="mailto:meritrise.apps@gmail.com">meritrise.apps@gmail.com</a>, or open an issue in the <a href="https://github.com/waivit/Maxus9EV_ODBII/issues">source repository</a>.</p>
+  <p>EVLiveCheck is not intended for children.</p>
+  <h2>Changes and contact</h2>
+  <p>We publish changes here with a new date. For privacy questions, email <a href="mailto:meritrise.apps@gmail.com">meritrise.apps@gmail.com</a>.</p>
 </main>
 </body>
 </html>
